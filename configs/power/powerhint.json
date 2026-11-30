@@ -365,26 +365,6 @@
             ],
             "DefaultIndex": 0,
             "ResetOnInit": true
-        },
-        {
-            "Name": "devCpusetSystemBackgroundCpus",
-            "Path": "/dev/cpuset/system-background/cpus",
-            "Values": [
-                "0",
-                "7"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
-        },
-        {
-            "Name": "devCpusetTopAppCpus",
-            "Path": "/dev/cpuset/top-app/cpus",
-            "Values": [
-                "0",
-                "248"
-            ],
-            "DefaultIndex": 0,
-            "ResetOnInit": true
         }
     ],
     "Actions": [
@@ -770,18 +750,6 @@
             "PowerHint": "CAMERA_LAUNCH",
             "Node": "sysDevicesSystemCpuBusDcvsLlccBoostFreq",
             "Value": "1211000",
-            "Duration": 1000
-        },
-        {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "devCpusetSystemBackgroundCpus",
-            "Value": "7",
-            "Duration": 1000
-        },
-        {
-            "PowerHint": "CAMERA_LAUNCH",
-            "Node": "devCpusetTopAppCpus",
-            "Value": "248",
             "Duration": 1000
         }
     ]
